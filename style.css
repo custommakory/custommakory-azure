@@ -1,0 +1,87 @@
+/* Custom Makory - Azure site, blueprint / technical drawing style.
+   Navy #0A2540, gold #FFCC00, light blue-grey #EEF2F6. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #EEF2F6;
+  color: #111;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: #0A2540; text-decoration: underline; text-decoration-color: #FFCC00; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: #000; }
+
+/* Header: navy bar with gold rule */
+.site-header { background: #0A2540; border-bottom: 4px solid #FFCC00; }
+.header-inner { max-width: 1060px; margin: 0 auto; padding: 18px 20px 14px; }
+.wordmark { color: #fff; font-size: 30px; font-weight: 800; letter-spacing: .5px; text-decoration: none; display: block; line-height: 1.15; }
+.wordmark::before { content: ""; display: inline-block; width: 12px; height: 12px; background: #FFCC00; margin-right: 10px; }
+.wordmark .since { display: block; font-size: 12px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: #FFCC00; margin-top: 4px; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.site-nav a { color: #fff; text-decoration: none; font-size: 15px; font-weight: 600; padding: 10px 12px; min-height: 44px; display: inline-flex; align-items: center; border: 1px solid transparent; border-radius: 6px; }
+.site-nav a:hover { border-color: #FFCC00; color: #FFCC00; }
+
+/* Blueprint hero band (homepage) */
+.hero-band {
+  background-color: #0A2540;
+  background-image:
+    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #fff;
+  padding: 26px 20px;
+}
+.hero-band .hero-inner { max-width: 1060px; margin: 0 auto; }
+.hero-band p { margin: 0 0 10px; }
+.hero-band .hero-kicker { color: #FFCC00; font-size: 13px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; }
+
+/* Main column: white panel, gold top border, navy left rail */
+.column { max-width: 1060px; margin: 0 auto; }
+main { background: #fff; border-top: 2px solid #FFCC00; border-left: 6px solid #0A2540; padding: 28px 30px 34px; }
+.page-head h1 { color: #0A2540; font-size: 34px; line-height: 1.2; margin: 6px 0 18px; }
+.eyebrow { color: #8a6d00; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 4px; }
+.page-photo { margin: 0 0 22px; position: relative; }
+.page-photo img { width: 100%; border: 1px solid #d7dee6; outline: 3px solid #FFCC00; outline-offset: 6px; }
+article h2 { color: #0A2540; font-size: 24px; margin: 30px 0 10px; padding-top: 6px; border-top: 1px solid #d7dee6; }
+article h2 .secnum { display: inline-block; background: #FFCC00; color: #0A2540; font-size: 14px; font-weight: 800; padding: 2px 9px; margin-right: 10px; border-radius: 3px; vertical-align: 2px; }
+article h3 { color: #111; font-size: 19px; margin: 22px 0 8px; }
+article p { margin: 0 0 14px; }
+article ul, article ol { margin: 0 0 16px; padding-left: 24px; }
+article li { margin-bottom: 6px; }
+
+/* Hub rows: numbered blueprint rows with small photos */
+.hub-thumb { width: 150px; float: left; margin: 4px 16px 12px 0; border: 1px solid #d7dee6; outline: 2px solid #FFCC00; outline-offset: 3px; }
+.hub article h2 { clear: both; }
+.hub article h2 .secnum { margin-right: 8px; }
+
+/* Order strip before the closing paragraph */
+.order-strip { background: #0A2540; color: #fff; border-left: 6px solid #FFCC00; padding: 20px 22px; margin: 28px 0 18px; }
+.order-strip p { margin: 0 0 12px; }
+.order-strip strong { color: #FFCC00; }
+.order-strip .btn { display: inline-block; background: #FFCC00; color: #0A2540; font-weight: 800; text-decoration: none; padding: 12px 18px; min-height: 44px; margin: 4px 10px 4px 0; border-radius: 4px; }
+
+/* Footer: navy, 3 columns */
+.site-footer { background: #0A2540; color: #dbe4ee; border-top: 4px solid #FFCC00; padding: 26px 20px 18px; }
+.footer-inner { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 24px; }
+.site-footer h3 { color: #FFCC00; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 10px; }
+.site-footer p { margin: 0 0 10px; font-size: 15px; }
+.site-footer a { color: #fff; }
+.site-footer nav a { display: block; padding: 6px 0; min-height: 32px; }
+.footer-bottom { max-width: 1060px; margin: 18px auto 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.25); font-size: 14px; }
+.footer-bottom nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 8px; }
+.footer-bottom nav a { padding: 6px 0; min-height: 32px; }
+.copyright { color: #9fb0c3; margin: 0; }
+
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  main { padding: 22px 18px 28px; border-left-width: 4px; }
+  .page-head h1 { font-size: 27px; }
+  .wordmark { font-size: 25px; }
+  .site-nav a { padding: 10px 10px; font-size: 14px; }
+  .hub-thumb { width: 110px; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .hero-band { padding: 20px 16px; }
+}
